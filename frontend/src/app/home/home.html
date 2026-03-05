@@ -1,0 +1,6 @@
+<main class="main-window">
+    <app-calendar-pick (dashboardOpen)="pickedDate = $event" />
+    @if(pickedDate) {
+    <app-side-dashboard class="aside-dashboard" [userActivitesAll]="activites" (close)="pickedDate = undefined" [types]="types" [pickedDate]="pickedDate" />
+    }
+</main>

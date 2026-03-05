@@ -1,0 +1,38 @@
+<div class="field">
+    <p>Упражнение</p>
+
+    <input
+      type="text"
+      maxlength="50"
+      (input)="onExerciseNameChange($event.target.value)"
+      placeholder="Название">
+
+    @if(validation.exerciseName) {
+        <p class="warning">{{validation.exerciseName}}</p>
+    }
+</div>
+
+<div class="field">
+    <p>Цель (мин)</p>
+
+    <input
+      type="number"
+      max="300"
+      (input)="onDurationChange($event.target.value)"
+      placeholder="Продолжительность">
+
+    @if(validation.targetDurationMinutes) {
+        <p class="warning">{{validation.targetDurationMinutes}}</p>
+    }
+</div>
+
+<div class="field">
+    <p>Описание (необязательно)</p>
+
+    <textarea
+      #desc
+      rows="5"
+      cols="30"
+      (input)="onDescriptionChange(desc.value)">
+    </textarea>
+</div>

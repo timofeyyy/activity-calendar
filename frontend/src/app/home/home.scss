@@ -1,0 +1,14 @@
+@use "../../variables.scss" as v;
+
+.main-window {
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #279668;
+    .aside-dashboard {
+        height: 100%;
+        margin: 0;
+    }
+}

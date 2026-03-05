@@ -1,0 +1,84 @@
+<!-- <div class="new-activity">
+    <form action="">
+        <div class="close">
+            <img src="/assets/images/close.svg" alt="" (click)="closeCreation.emit()">
+        </div>
+        <h4 class="new-type-activity">Новая активность</h4>
+        <div class="field">
+            <p>Тип активности {{selectedActivity}}</p>
+            <select (change)="onActivityTypeSelected($event.target)">
+                @for (type of types; track $index) {
+                <option [value]="type.id">{{type.alias}}</option>
+                }
+            </select>
+        </div>
+        @switch (selectedActivity) {
+        @case (ActivityType.Cycling) {
+        <app-cycling [warning]="warning ? 'Поле обязательно к заполнению' : undefined" (onValueCahnged)="onValueCahnged($event)" (warningNotify)="warning = $event"/>
+        }
+        @case (ActivityType.Running) {
+        <app-running [warning]="warning ? 'Поле обязательно к заполнению' : undefined" (onValueCahnged)="onValueCahnged($event)" (warningNotify)="warning = $event"/>
+        }
+        @case (ActivityType.Swimming) {
+        <app-swimming [warning]="warning ? 'Поле обязательно к заполнению' : undefined" (onValueCahnged)="onValueCahnged($event)" (warningNotify)="warning = $event"/>
+        }
+        @case (ActivityType.StrengthTraining) {
+        <app-strength-exercises [warning]="warning ? 'Поле обязательно к заполнению' : undefined"  (onValueCahnged)="onValueCahnged($event)" (warningNotify)="warning = $event"/>
+        }
+        @case (ActivityType.Yoga) {
+        <app-yoga [warning]="warning ? 'Поле обязательно к заполнению' : undefined"  (onValueCahnged)="onValueCahnged($event)" (warningNotify)="warning = $event"/>
+        }
+        }
+        <div class="controllers">
+            <button (click)="post()">Create</button>
+        </div>
+    </form>
+</div>  -->
+
+
+<div class="new-activity">
+    <form>
+        <div class="close">
+            <img src="/assets/images/close.svg" (click)="closeCreation.emit()">
+        </div>
+
+        <h4 class="new-type-activity">Новая активность</h4>
+
+        <div class="field">
+            <p>Тип активности</p>
+            <select (change)="onActivityTypeSelected($event.target)">
+                @for (type of types; track $index) {
+                <option [value]="type.id">{{type.alias}}</option>
+                }
+            </select>
+        </div>
+
+        @switch (selectedActivity) {
+        @case (ActivityType.Cycling) {
+        <app-cycling (onValueCahnged)="onChildChanged($event)" />
+        }
+           @case (ActivityType.Running) {
+            <app-running (onValueCahnged)="onChildChanged($event)"/>
+        }
+
+         @case (ActivityType.Swimming) {
+            <app-swimming (onValueCahnged)="onChildChanged($event)"/>
+        } 
+
+        @case (ActivityType.StrengthTraining) {
+        <app-strength-exercises (onValueCahnged)="onChildChanged($event)" />
+        }
+
+        @case (ActivityType.Yoga) {
+            <app-yoga (onValueCahnged)="onChildChanged($event)"/>
+        } 
+
+        }
+
+        <div class="controllers">
+            <button type="button" [disabled]="!isFormValid" (click)="post()">
+                Create
+            </button>
+        </div>
+    </form>
+</div>

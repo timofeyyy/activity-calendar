@@ -1,0 +1,114 @@
+<aside>
+    <!-- <h2>Ничего не запалнировано</h2> -->
+    <h2 class="main-phrases">Запалнированные мероприятия на дату</h2>
+    <div class="activites">
+        @if(createWindow) {
+        <app-creation-form (closeCreation)="createWindow = false" [types]="types" [pickedDate]="pickedDate" />
+        }
+        @for (activity of userDateActivites; track $index) {
+        <div class="activity">
+            <h4 class="type-activity">
+                {{typesDict[activity.activityType].alias}}
+            </h4>
+            <p class="progress">
+
+                Цель "{{targetOptions[activity.goalType].alias}}"
+            </p>
+            @if(editingActivityId === activity.id) {
+            <label>
+                @switch(editingField) {
+                @case('actualDistanceKm') { Пройдено км: }
+                @case('actualDurationMinutes') { Время выполнения (мин): }
+                @case('actualRepetitions') { Кол-во повторений: }
+                }
+            </label>
+            <input type="number" [(ngModel)]="editingValue">
+            <button (click)="saveStatus(activity)">Сохранить</button>
+            <button (click)="cancelEditing()">Отмена</button>
+            }
+            @else {
+            <!-- @if(activity.targetDistanceKm) {
+            <p class="progress">{{activity.actualDistanceKm??0}}/{{activity.targetDistanceKm}} км</p>
+            }
+            @if(activity.targetDurationMinutes) {
+            <p class="progress">{{activity.actualDurationMinutes??0}}/{{activity.targetDurationMinutes}} мин</p>
+            }
+            @if(activity.targetRepetitions) {
+            <p class="progress">{{activity.actualRepetitions??0}}/{{activity.targetRepetitions}} раз</p>
+            } -->
+            <p class="progress">
+                Статус выполнения:
+                @if(activity.targetDistanceKm) {
+                "{{activity.actualDistanceKm??0}}/{{activity.targetDistanceKm}}
+                ({{targetOptions[TargetType.Distance].unit}})"
+                }
+                @if(activity.targetDurationMinutes) {
+                "{{activity.actualDurationMinutes??0}}/{{activity.targetDurationMinutes}}
+                ({{targetOptions[TargetType.Duration].unit}})"
+                }
+                @if(activity.targetRepetitions) {
+                "{{activity.actualRepetitions??0}}/{{activity.targetRepetitions}}
+                ({{targetOptions[TargetType.Repetition].unit}})"
+                }
+
+            </p>
+            <!-- @if(activity.description) { -->
+            <p class="progress">
+                Описание:
+                {{activity.description}}
+            </p>
+            <!-- } -->
+            }
+            <!-- @if(activity.exerciseName) {
+            <p class="progress">
+                Название упражнения
+                "{{activity.exerciseName}}"
+            </p>
+            }
+
+            <p class="progress">
+                Статус выполнения:
+                @if(activity.targetDistanceKm) {
+                "{{activity.actualDistanceKm??0}}/{{activity.targetDistanceKm}}
+                ({{targetOptions[TargetType.Distance].unit}})"
+                }
+                @if(activity.targetDurationMinutes) {
+                "{{activity.actualDurationMinutes??0}}/{{activity.targetDurationMinutes}}
+                ({{targetOptions[TargetType.Duration].unit}})"
+                }
+                @if(activity.targetRepetitions) {
+                "{{activity.actualRepetitions??0}}/{{activity.targetRepetitions}}
+                ({{targetOptions[TargetType.Repetition].unit}})"
+                }
+
+            </p>
+            @if(activity.description) {
+            <p class="progress">
+                Описание:
+                {{activity.description}}
+            </p>
+            } -->
+
+            <div class="item-actions">
+                <div class="edit" (click)="startEditingStatus(activity)">
+                    <img src="/assets/images/edit.svg" alt="">
+                </div>
+                <div class="delete" (click)="deleteActivity(typesDict[activity.activityType].name, activity.id)">
+                    <img src="/assets/images/delete.svg" alt="">
+                </div>
+            </div>
+        </div>
+        }
+        @empty {
+        <div class="empty">
+            <h2 class="main-phrases">Еще ничего не запланированно</h2>
+
+            <img src="/assets/images/no-result.svg" alt="">
+
+        </div>
+        }
+    </div>
+    <div class="float-new-item" (click)="createWindow = true">
+        <img src="/assets/images/new.svg">
+    </div>
+</aside>

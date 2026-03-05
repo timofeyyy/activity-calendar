@@ -1,0 +1,50 @@
+<div class="field">
+    <p>Тип цели</p>
+
+    <div class="target-type">
+        <input
+          type="radio"
+          [value]="TargetType.Distance"
+          [ngModel]="targetType"
+          (ngModelChange)="onTargetTypeChange($event)"
+          name="target-type"
+          id="distance">
+        <label for="distance">Дистанция</label>
+    </div>
+
+    <div class="target-type">
+        <input
+          type="radio"
+          [value]="TargetType.Duration"
+          [ngModel]="targetType"
+          (ngModelChange)="onTargetTypeChange($event)"
+          name="target-type"
+          id="time">
+        <label for="time">Время</label>
+    </div>
+</div>
+
+<div class="field">
+    <p>Цель ({{targetOptions[targetType].unit}})</p>
+
+    <input
+      type="number"
+      (input)="onGoalChange($event.target.value)"
+      [placeholder]="targetOptions[targetType].alias"
+      max="50">
+
+    @if(validation.goalValue) {
+        <p class="warning">{{validation.goalValue}}</p>
+    }
+</div>
+
+<div class="field">
+    <p>Описание (необязательно)</p>
+
+    <textarea
+      #desc
+      rows="5"
+      cols="30"
+      (input)="onDescriptionChange(desc.value)">
+    </textarea>
+</div>

@@ -1,0 +1,13 @@
+﻿namespace SportActivitesAPI.db.entities
+{
+	public class User
+	{
+		public int Id { get; set; }
+
+		public string Email { get; set; } = string.Empty;
+
+		public string PasswordHash { get; set; } = string.Empty;
+
+		public ICollection<UserActivity> Activities { get; set; } = new List<UserActivity>();
+	}
+}

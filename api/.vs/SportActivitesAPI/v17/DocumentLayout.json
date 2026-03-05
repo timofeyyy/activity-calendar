@@ -1,0 +1,570 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\test_task\\api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{23DC70D4-0B32-4542-84F6-7107CDBD2552}|SportActivitesAPI\\SportActivitesAPI.csproj|c:\\test_task\\api\\sportactivitesapi\\services\\swimmingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23DC70D4-0B32-4542-84F6-7107CDBD2552}|SportActivitesAPI\\SportActivitesAPI.csproj|solutionrelative:sportactivitesapi\\services\\swimmingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23DC70D4-0B32-4542-84F6-7107CDBD2552}|SportActivitesAPI\\SportActivitesAPI.csproj|c:\\test_task\\api\\sportactivitesapi\\services\\runningservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23DC70D4-0B32-4542-84F6-7107CDBD2552}|SportActivitesAPI\\SportActivitesAPI.csproj|solutionrelative:sportactivitesapi\\services\\runningservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23DC70D4-0B32-4542-84F6-7107CDBD2552}|SportActivitesAPI\\SportActivitesAPI.csproj|c:\\test_task\\api\\sportactivitesapi\\services\\powertrainingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23DC70D4-0B32-4542-84F6-7107CDBD2552}|SportActivitesAPI\\SportActivitesAPI.csproj|solutionrelative:sportactivitesapi\\services\\powertrainingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23DC70D4-0B32-4542-84F6-7107CDBD2552}|SportActivitesAPI\\SportActivitesAPI.csproj|c:\\test_task\\api\\sportactivitesapi\\services\\yogaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23DC70D4-0B32-4542-84F6-7107CDBD2552}|SportActivitesAPI\\SportActivitesAPI.csproj|solutionrelative:sportactivitesapi\\services\\yogaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23DC70D4-0B32-4542-84F6-7107CDBD2552}|SportActivitesAPI\\SportActivitesAPI.csproj|c:\\test_task\\api\\sportactivitesapi\\services\\useractivityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23DC70D4-0B32-4542-84F6-7107CDBD2552}|SportActivitesAPI\\SportActivitesAPI.csproj|solutionrelative:sportactivitesapi\\services\\useractivityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23DC70D4-0B32-4542-84F6-7107CDBD2552}|SportActivitesAPI\\SportActivitesAPI.csproj|c:\\test_task\\api\\sportactivitesapi\\services\\cyclingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23DC70D4-0B32-4542-84F6-7107CDBD2552}|SportActivitesAPI\\SportActivitesAPI.csproj|solutionrelative:sportactivitesapi\\services\\cyclingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23DC70D4-0B32-4542-84F6-7107CDBD2552}|SportActivitesAPI\\SportActivitesAPI.csproj|c:\\test_task\\api\\sportactivitesapi\\controllers\\activitescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23DC70D4-0B32-4542-84F6-7107CDBD2552}|SportActivitesAPI\\SportActivitesAPI.csproj|solutionrelative:sportactivitesapi\\controllers\\activitescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23DC70D4-0B32-4542-84F6-7107CDBD2552}|SportActivitesAPI\\SportActivitesAPI.csproj|c:\\test_task\\api\\sportactivitesapi\\controllers\\yougacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23DC70D4-0B32-4542-84F6-7107CDBD2552}|SportActivitesAPI\\SportActivitesAPI.csproj|solutionrelative:sportactivitesapi\\controllers\\yougacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23DC70D4-0B32-4542-84F6-7107CDBD2552}|SportActivitesAPI\\SportActivitesAPI.csproj|c:\\test_task\\api\\sportactivitesapi\\controllers\\swimmingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23DC70D4-0B32-4542-84F6-7107CDBD2552}|SportActivitesAPI\\SportActivitesAPI.csproj|solutionrelative:sportactivitesapi\\controllers\\swimmingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23DC70D4-0B32-4542-84F6-7107CDBD2552}|SportActivitesAPI\\SportActivitesAPI.csproj|c:\\test_task\\api\\sportactivitesapi\\deps\\enums\\appenum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23DC70D4-0B32-4542-84F6-7107CDBD2552}|SportActivitesAPI\\SportActivitesAPI.csproj|solutionrelative:sportactivitesapi\\deps\\enums\\appenum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23DC70D4-0B32-4542-84F6-7107CDBD2552}|SportActivitesAPI\\SportActivitesAPI.csproj|c:\\test_task\\api\\sportactivitesapi\\controllers\\strengthcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23DC70D4-0B32-4542-84F6-7107CDBD2552}|SportActivitesAPI\\SportActivitesAPI.csproj|solutionrelative:sportactivitesapi\\controllers\\strengthcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23DC70D4-0B32-4542-84F6-7107CDBD2552}|SportActivitesAPI\\SportActivitesAPI.csproj|c:\\test_task\\api\\sportactivitesapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23DC70D4-0B32-4542-84F6-7107CDBD2552}|SportActivitesAPI\\SportActivitesAPI.csproj|solutionrelative:sportactivitesapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23DC70D4-0B32-4542-84F6-7107CDBD2552}|SportActivitesAPI\\SportActivitesAPI.csproj|c:\\test_task\\api\\sportactivitesapi\\controllers\\bycyclingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23DC70D4-0B32-4542-84F6-7107CDBD2552}|SportActivitesAPI\\SportActivitesAPI.csproj|solutionrelative:sportactivitesapi\\controllers\\bycyclingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23DC70D4-0B32-4542-84F6-7107CDBD2552}|SportActivitesAPI\\SportActivitesAPI.csproj|c:\\test_task\\api\\sportactivitesapi\\controllers\\runningcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23DC70D4-0B32-4542-84F6-7107CDBD2552}|SportActivitesAPI\\SportActivitesAPI.csproj|solutionrelative:sportactivitesapi\\controllers\\runningcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23DC70D4-0B32-4542-84F6-7107CDBD2552}|SportActivitesAPI\\SportActivitesAPI.csproj|c:\\test_task\\api\\sportactivitesapi\\db\\entities\\bycycle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23DC70D4-0B32-4542-84F6-7107CDBD2552}|SportActivitesAPI\\SportActivitesAPI.csproj|solutionrelative:sportactivitesapi\\db\\entities\\bycycle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23DC70D4-0B32-4542-84F6-7107CDBD2552}|SportActivitesAPI\\SportActivitesAPI.csproj|c:\\test_task\\api\\sportactivitesapi\\db\\entities\\powertraining.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23DC70D4-0B32-4542-84F6-7107CDBD2552}|SportActivitesAPI\\SportActivitesAPI.csproj|solutionrelative:sportactivitesapi\\db\\entities\\powertraining.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23DC70D4-0B32-4542-84F6-7107CDBD2552}|SportActivitesAPI\\SportActivitesAPI.csproj|c:\\test_task\\api\\sportactivitesapi\\db\\entities\\running.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23DC70D4-0B32-4542-84F6-7107CDBD2552}|SportActivitesAPI\\SportActivitesAPI.csproj|solutionrelative:sportactivitesapi\\db\\entities\\running.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23DC70D4-0B32-4542-84F6-7107CDBD2552}|SportActivitesAPI\\SportActivitesAPI.csproj|c:\\test_task\\api\\sportactivitesapi\\db\\entities\\swiming.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23DC70D4-0B32-4542-84F6-7107CDBD2552}|SportActivitesAPI\\SportActivitesAPI.csproj|solutionrelative:sportactivitesapi\\db\\entities\\swiming.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23DC70D4-0B32-4542-84F6-7107CDBD2552}|SportActivitesAPI\\SportActivitesAPI.csproj|c:\\test_task\\api\\sportactivitesapi\\db\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23DC70D4-0B32-4542-84F6-7107CDBD2552}|SportActivitesAPI\\SportActivitesAPI.csproj|solutionrelative:sportactivitesapi\\db\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23DC70D4-0B32-4542-84F6-7107CDBD2552}|SportActivitesAPI\\SportActivitesAPI.csproj|c:\\test_task\\api\\sportactivitesapi\\db\\entities\\yoga.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23DC70D4-0B32-4542-84F6-7107CDBD2552}|SportActivitesAPI\\SportActivitesAPI.csproj|solutionrelative:sportactivitesapi\\db\\entities\\yoga.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23DC70D4-0B32-4542-84F6-7107CDBD2552}|SportActivitesAPI\\SportActivitesAPI.csproj|c:\\test_task\\api\\sportactivitesapi\\db\\entities\\useractivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23DC70D4-0B32-4542-84F6-7107CDBD2552}|SportActivitesAPI\\SportActivitesAPI.csproj|solutionrelative:sportactivitesapi\\db\\entities\\useractivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23DC70D4-0B32-4542-84F6-7107CDBD2552}|SportActivitesAPI\\SportActivitesAPI.csproj|c:\\test_task\\api\\sportactivitesapi\\db\\context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23DC70D4-0B32-4542-84F6-7107CDBD2552}|SportActivitesAPI\\SportActivitesAPI.csproj|solutionrelative:sportactivitesapi\\db\\context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23DC70D4-0B32-4542-84F6-7107CDBD2552}|SportActivitesAPI\\SportActivitesAPI.csproj|c:\\test_task\\api\\sportactivitesapi\\deps\\dto\\runningdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23DC70D4-0B32-4542-84F6-7107CDBD2552}|SportActivitesAPI\\SportActivitesAPI.csproj|solutionrelative:sportactivitesapi\\deps\\dto\\runningdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23DC70D4-0B32-4542-84F6-7107CDBD2552}|SportActivitesAPI\\SportActivitesAPI.csproj|c:\\test_task\\api\\sportactivitesapi\\deps\\dto\\yogadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23DC70D4-0B32-4542-84F6-7107CDBD2552}|SportActivitesAPI\\SportActivitesAPI.csproj|solutionrelative:sportactivitesapi\\deps\\dto\\yogadto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23DC70D4-0B32-4542-84F6-7107CDBD2552}|SportActivitesAPI\\SportActivitesAPI.csproj|c:\\test_task\\api\\sportactivitesapi\\deps\\dto\\swimmingdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23DC70D4-0B32-4542-84F6-7107CDBD2552}|SportActivitesAPI\\SportActivitesAPI.csproj|solutionrelative:sportactivitesapi\\deps\\dto\\swimmingdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23DC70D4-0B32-4542-84F6-7107CDBD2552}|SportActivitesAPI\\SportActivitesAPI.csproj|c:\\test_task\\api\\sportactivitesapi\\deps\\dto\\strengthdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23DC70D4-0B32-4542-84F6-7107CDBD2552}|SportActivitesAPI\\SportActivitesAPI.csproj|solutionrelative:sportactivitesapi\\deps\\dto\\strengthdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23DC70D4-0B32-4542-84F6-7107CDBD2552}|SportActivitesAPI\\SportActivitesAPI.csproj|c:\\test_task\\api\\sportactivitesapi\\deps\\dto\\bicycledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23DC70D4-0B32-4542-84F6-7107CDBD2552}|SportActivitesAPI\\SportActivitesAPI.csproj|solutionrelative:sportactivitesapi\\deps\\dto\\bicycledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23DC70D4-0B32-4542-84F6-7107CDBD2552}|SportActivitesAPI\\SportActivitesAPI.csproj|c:\\test_task\\api\\sportactivitesapi\\init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23DC70D4-0B32-4542-84F6-7107CDBD2552}|SportActivitesAPI\\SportActivitesAPI.csproj|solutionrelative:sportactivitesapi\\init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23DC70D4-0B32-4542-84F6-7107CDBD2552}|SportActivitesAPI\\SportActivitesAPI.csproj|c:\\test_task\\api\\sportactivitesapi\\deps\\extensions\\activityenumextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23DC70D4-0B32-4542-84F6-7107CDBD2552}|SportActivitesAPI\\SportActivitesAPI.csproj|solutionrelative:sportactivitesapi\\deps\\extensions\\activityenumextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{23DC70D4-0B32-4542-84F6-7107CDBD2552}|SportActivitesAPI\\SportActivitesAPI.csproj|c:\\test_task\\api\\sportactivitesapi\\deps\\interfaces\\idistnaceperiod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{23DC70D4-0B32-4542-84F6-7107CDBD2552}|SportActivitesAPI\\SportActivitesAPI.csproj|solutionrelative:sportactivitesapi\\deps\\interfaces\\idistnaceperiod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserActivityService.cs",
+              "DocumentMoniker": "C:\\test_task\\api\\SportActivitesAPI\\services\\UserActivityService.cs",
+              "RelativeDocumentMoniker": "SportActivitesAPI\\services\\UserActivityService.cs",
+              "ToolTip": "C:\\test_task\\api\\SportActivitesAPI\\services\\UserActivityService.cs",
+              "RelativeToolTip": "SportActivitesAPI\\services\\UserActivityService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T00:10:07.653Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CyclingService.cs",
+              "DocumentMoniker": "C:\\test_task\\api\\SportActivitesAPI\\services\\CyclingService.cs",
+              "RelativeDocumentMoniker": "SportActivitesAPI\\services\\CyclingService.cs",
+              "ToolTip": "C:\\test_task\\api\\SportActivitesAPI\\services\\CyclingService.cs",
+              "RelativeToolTip": "SportActivitesAPI\\services\\CyclingService.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAYwD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T21:40:35.1Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PowerTrainingService.cs",
+              "DocumentMoniker": "C:\\test_task\\api\\SportActivitesAPI\\services\\PowerTrainingService.cs",
+              "RelativeDocumentMoniker": "SportActivitesAPI\\services\\PowerTrainingService.cs",
+              "ToolTip": "C:\\test_task\\api\\SportActivitesAPI\\services\\PowerTrainingService.cs",
+              "RelativeToolTip": "SportActivitesAPI\\services\\PowerTrainingService.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAIwEAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T21:44:34.603Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "RunningService.cs",
+              "DocumentMoniker": "C:\\test_task\\api\\SportActivitesAPI\\services\\RunningService.cs",
+              "RelativeDocumentMoniker": "SportActivitesAPI\\services\\RunningService.cs",
+              "ToolTip": "C:\\test_task\\api\\SportActivitesAPI\\services\\RunningService.cs",
+              "RelativeToolTip": "SportActivitesAPI\\services\\RunningService.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAADwvycAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T21:45:03.749Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SwimmingService.cs",
+              "DocumentMoniker": "C:\\test_task\\api\\SportActivitesAPI\\services\\SwimmingService.cs",
+              "RelativeDocumentMoniker": "SportActivitesAPI\\services\\SwimmingService.cs",
+              "ToolTip": "C:\\test_task\\api\\SportActivitesAPI\\services\\SwimmingService.cs",
+              "RelativeToolTip": "SportActivitesAPI\\services\\SwimmingService.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAADwvygAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T21:41:34.366Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "YogaService.cs",
+              "DocumentMoniker": "C:\\test_task\\api\\SportActivitesAPI\\services\\YogaService.cs",
+              "RelativeDocumentMoniker": "SportActivitesAPI\\services\\YogaService.cs",
+              "ToolTip": "C:\\test_task\\api\\SportActivitesAPI\\services\\YogaService.cs",
+              "RelativeToolTip": "SportActivitesAPI\\services\\YogaService.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T21:40:23.973Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ActivitesController.cs",
+              "DocumentMoniker": "C:\\test_task\\api\\SportActivitesAPI\\controllers\\ActivitesController.cs",
+              "RelativeDocumentMoniker": "SportActivitesAPI\\controllers\\ActivitesController.cs",
+              "ToolTip": "C:\\test_task\\api\\SportActivitesAPI\\controllers\\ActivitesController.cs",
+              "RelativeToolTip": "SportActivitesAPI\\controllers\\ActivitesController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T00:09:57.821Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "SwimmingController.cs",
+              "DocumentMoniker": "C:\\test_task\\api\\SportActivitesAPI\\controllers\\SwimmingController.cs",
+              "RelativeDocumentMoniker": "SportActivitesAPI\\controllers\\SwimmingController.cs",
+              "ToolTip": "C:\\test_task\\api\\SportActivitesAPI\\controllers\\SwimmingController.cs",
+              "RelativeToolTip": "SportActivitesAPI\\controllers\\SwimmingController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwFgAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T22:19:07.847Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "StrengthController.cs",
+              "DocumentMoniker": "C:\\test_task\\api\\SportActivitesAPI\\controllers\\StrengthController.cs",
+              "RelativeDocumentMoniker": "SportActivitesAPI\\controllers\\StrengthController.cs",
+              "ToolTip": "C:\\test_task\\api\\SportActivitesAPI\\controllers\\StrengthController.cs",
+              "RelativeToolTip": "SportActivitesAPI\\controllers\\StrengthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T22:06:13.837Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\test_task\\api\\SportActivitesAPI\\Program.cs",
+              "RelativeDocumentMoniker": "SportActivitesAPI\\Program.cs",
+              "ToolTip": "C:\\test_task\\api\\SportActivitesAPI\\Program.cs",
+              "RelativeToolTip": "SportActivitesAPI\\Program.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAADkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T22:22:34.284Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "BycyclingController.cs",
+              "DocumentMoniker": "C:\\test_task\\api\\SportActivitesAPI\\controllers\\BycyclingController.cs",
+              "RelativeDocumentMoniker": "SportActivitesAPI\\controllers\\BycyclingController.cs",
+              "ToolTip": "C:\\test_task\\api\\SportActivitesAPI\\controllers\\BycyclingController.cs",
+              "RelativeToolTip": "SportActivitesAPI\\controllers\\BycyclingController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwCgAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T22:21:27.92Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AppEnum.cs",
+              "DocumentMoniker": "C:\\test_task\\api\\SportActivitesAPI\\deps\\enums\\AppEnum.cs",
+              "RelativeDocumentMoniker": "SportActivitesAPI\\deps\\enums\\AppEnum.cs",
+              "ToolTip": "C:\\test_task\\api\\SportActivitesAPI\\deps\\enums\\AppEnum.cs",
+              "RelativeToolTip": "SportActivitesAPI\\deps\\enums\\AppEnum.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T21:41:25.009Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "YougaController.cs",
+              "DocumentMoniker": "C:\\test_task\\api\\SportActivitesAPI\\controllers\\YougaController.cs",
+              "RelativeDocumentMoniker": "SportActivitesAPI\\controllers\\YougaController.cs",
+              "ToolTip": "C:\\test_task\\api\\SportActivitesAPI\\controllers\\YougaController.cs",
+              "RelativeToolTip": "SportActivitesAPI\\controllers\\YougaController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAA1wBwAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T22:17:57.22Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RunningController.cs",
+              "DocumentMoniker": "C:\\test_task\\api\\SportActivitesAPI\\controllers\\RunningController.cs",
+              "RelativeDocumentMoniker": "SportActivitesAPI\\controllers\\RunningController.cs",
+              "ToolTip": "C:\\test_task\\api\\SportActivitesAPI\\controllers\\RunningController.cs",
+              "RelativeToolTip": "SportActivitesAPI\\controllers\\RunningController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T22:04:21.059Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Swiming.cs",
+              "DocumentMoniker": "C:\\test_task\\api\\SportActivitesAPI\\db\\entities\\Swiming.cs",
+              "RelativeDocumentMoniker": "SportActivitesAPI\\db\\entities\\Swiming.cs",
+              "ToolTip": "C:\\test_task\\api\\SportActivitesAPI\\db\\entities\\Swiming.cs",
+              "RelativeToolTip": "SportActivitesAPI\\db\\entities\\Swiming.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T21:41:37.706Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\test_task\\api\\SportActivitesAPI\\db\\entities\\User.cs",
+              "RelativeDocumentMoniker": "SportActivitesAPI\\db\\entities\\User.cs",
+              "ToolTip": "C:\\test_task\\api\\SportActivitesAPI\\db\\entities\\User.cs",
+              "RelativeToolTip": "SportActivitesAPI\\db\\entities\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T21:42:27.933Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Yoga.cs",
+              "DocumentMoniker": "C:\\test_task\\api\\SportActivitesAPI\\db\\entities\\Yoga.cs",
+              "RelativeDocumentMoniker": "SportActivitesAPI\\db\\entities\\Yoga.cs",
+              "ToolTip": "C:\\test_task\\api\\SportActivitesAPI\\db\\entities\\Yoga.cs",
+              "RelativeToolTip": "SportActivitesAPI\\db\\entities\\Yoga.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T20:59:17.362Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "UserActivity.cs",
+              "DocumentMoniker": "C:\\test_task\\api\\SportActivitesAPI\\db\\entities\\UserActivity.cs",
+              "RelativeDocumentMoniker": "SportActivitesAPI\\db\\entities\\UserActivity.cs",
+              "ToolTip": "C:\\test_task\\api\\SportActivitesAPI\\db\\entities\\UserActivity.cs",
+              "RelativeToolTip": "SportActivitesAPI\\db\\entities\\UserActivity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T21:42:27.045Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Context.cs",
+              "DocumentMoniker": "C:\\test_task\\api\\SportActivitesAPI\\db\\Context.cs",
+              "RelativeDocumentMoniker": "SportActivitesAPI\\db\\Context.cs",
+              "ToolTip": "C:\\test_task\\api\\SportActivitesAPI\\db\\Context.cs",
+              "RelativeToolTip": "SportActivitesAPI\\db\\Context.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAuwHYAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T22:15:29.641Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "RunningDto.cs",
+              "DocumentMoniker": "C:\\test_task\\api\\SportActivitesAPI\\deps\\dto\\RunningDto.cs",
+              "RelativeDocumentMoniker": "SportActivitesAPI\\deps\\dto\\RunningDto.cs",
+              "ToolTip": "C:\\test_task\\api\\SportActivitesAPI\\deps\\dto\\RunningDto.cs",
+              "RelativeToolTip": "SportActivitesAPI\\deps\\dto\\RunningDto.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAmwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T21:47:03.229Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Running.cs",
+              "DocumentMoniker": "C:\\test_task\\api\\SportActivitesAPI\\db\\entities\\Running.cs",
+              "RelativeDocumentMoniker": "SportActivitesAPI\\db\\entities\\Running.cs",
+              "ToolTip": "C:\\test_task\\api\\SportActivitesAPI\\db\\entities\\Running.cs",
+              "RelativeToolTip": "SportActivitesAPI\\db\\entities\\Running.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T21:42:14.331Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PowerTraining.cs",
+              "DocumentMoniker": "C:\\test_task\\api\\SportActivitesAPI\\db\\entities\\PowerTraining.cs",
+              "RelativeDocumentMoniker": "SportActivitesAPI\\db\\entities\\PowerTraining.cs",
+              "ToolTip": "C:\\test_task\\api\\SportActivitesAPI\\db\\entities\\PowerTraining.cs",
+              "RelativeToolTip": "SportActivitesAPI\\db\\entities\\PowerTraining.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T21:42:18.187Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Bycycle.cs",
+              "DocumentMoniker": "C:\\test_task\\api\\SportActivitesAPI\\db\\entities\\Bycycle.cs",
+              "RelativeDocumentMoniker": "SportActivitesAPI\\db\\entities\\Bycycle.cs",
+              "ToolTip": "C:\\test_task\\api\\SportActivitesAPI\\db\\entities\\Bycycle.cs",
+              "RelativeToolTip": "SportActivitesAPI\\db\\entities\\Bycycle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T21:42:20.644Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "YogaDto.cs",
+              "DocumentMoniker": "C:\\test_task\\api\\SportActivitesAPI\\deps\\dto\\YogaDto.cs",
+              "RelativeDocumentMoniker": "SportActivitesAPI\\deps\\dto\\YogaDto.cs",
+              "ToolTip": "C:\\test_task\\api\\SportActivitesAPI\\deps\\dto\\YogaDto.cs",
+              "RelativeToolTip": "SportActivitesAPI\\deps\\dto\\YogaDto.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T22:05:50.001Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "StrengthDto.cs",
+              "DocumentMoniker": "C:\\test_task\\api\\SportActivitesAPI\\deps\\dto\\StrengthDto.cs",
+              "RelativeDocumentMoniker": "SportActivitesAPI\\deps\\dto\\StrengthDto.cs",
+              "ToolTip": "C:\\test_task\\api\\SportActivitesAPI\\deps\\dto\\StrengthDto.cs",
+              "RelativeToolTip": "SportActivitesAPI\\deps\\dto\\StrengthDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T22:05:30.86Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "SwimmingDto.cs",
+              "DocumentMoniker": "C:\\test_task\\api\\SportActivitesAPI\\deps\\dto\\SwimmingDto.cs",
+              "RelativeDocumentMoniker": "SportActivitesAPI\\deps\\dto\\SwimmingDto.cs",
+              "ToolTip": "C:\\test_task\\api\\SportActivitesAPI\\deps\\dto\\SwimmingDto.cs",
+              "RelativeToolTip": "SportActivitesAPI\\deps\\dto\\SwimmingDto.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAA2wCAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T21:47:06.958Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "BicycleDto.cs",
+              "DocumentMoniker": "C:\\test_task\\api\\SportActivitesAPI\\deps\\dto\\BicycleDto.cs",
+              "RelativeDocumentMoniker": "SportActivitesAPI\\deps\\dto\\BicycleDto.cs",
+              "ToolTip": "C:\\test_task\\api\\SportActivitesAPI\\deps\\dto\\BicycleDto.cs",
+              "RelativeToolTip": "SportActivitesAPI\\deps\\dto\\BicycleDto.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAIwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T21:46:52.441Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Init.cs",
+              "DocumentMoniker": "C:\\test_task\\api\\SportActivitesAPI\\Init.cs",
+              "RelativeDocumentMoniker": "SportActivitesAPI\\Init.cs",
+              "ToolTip": "C:\\test_task\\api\\SportActivitesAPI\\Init.cs",
+              "RelativeToolTip": "SportActivitesAPI\\Init.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAIwCIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T21:47:47.729Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ActivityEnumExtension.cs",
+              "DocumentMoniker": "C:\\test_task\\api\\SportActivitesAPI\\deps\\extensions\\ActivityEnumExtension.cs",
+              "RelativeDocumentMoniker": "SportActivitesAPI\\deps\\extensions\\ActivityEnumExtension.cs",
+              "ToolTip": "C:\\test_task\\api\\SportActivitesAPI\\deps\\extensions\\ActivityEnumExtension.cs",
+              "RelativeToolTip": "SportActivitesAPI\\deps\\extensions\\ActivityEnumExtension.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T21:47:45.472Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "IDistnacePeriod.cs",
+              "DocumentMoniker": "C:\\test_task\\api\\SportActivitesAPI\\deps\\interfaces\\IDistnacePeriod.cs",
+              "RelativeDocumentMoniker": "SportActivitesAPI\\deps\\interfaces\\IDistnacePeriod.cs",
+              "ToolTip": "C:\\test_task\\api\\SportActivitesAPI\\deps\\interfaces\\IDistnacePeriod.cs",
+              "RelativeToolTip": "SportActivitesAPI\\deps\\interfaces\\IDistnacePeriod.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T21:42:34.807Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

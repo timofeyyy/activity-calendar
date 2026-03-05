@@ -1,0 +1,34 @@
+<div class="window">
+  <div class="window__opts">
+    @if(pickedDate) {
+    <p class="date__view">{{(pickedDate | date: 'dd/MM/yyyy')}}</p>
+    }
+    <select name="window__month" id="window__month" [(ngModel)]="monthStr" (change)="pickMonth($event)">
+      @for (item of currentMonthes; track $index) {
+      <option>{{item}}</option>
+      }
+    </select>
+
+    <select [(ngModel)]="currentFullYear" name="window__year" id="window__year" (change)="pickFullYear($event)">
+      @for (item of years; track $index) {
+      <option>{{item}}</option>
+      }
+    </select>
+  </div>
+  <div class="window__body">
+    <div class="window__icon window__icon__left">
+      <img src="/assets/images/left.svg" alt="" (click)="prev()">
+    </div>
+    <div class="window__dates">
+      @for (item of diplayedCells; track $index) {
+      <div (click)="item.active ? pickDate(item.date) : ''" class="window__date"
+        [ngClass]="{'window__date--grey': !item.active, 'selected': item.active && item.date == PickedDate?.getDate() && currentMonth == PickedDate?.getMonth() && PickedDate?.getFullYear() == currentFullYear}">
+        <span>{{item.date}}</span>
+      </div>
+      }
+    </div>
+    <div class="window__icon window__icon__right">
+      <img src="/assets/images/left.svg" alt="" (click)="next()">
+    </div>
+  </div>
+</div>

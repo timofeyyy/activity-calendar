@@ -1,0 +1,84 @@
+@use "../../variables.scss" as v;
+
+.field {
+    margin: max(0.5vw, 5px) 0;
+    p {
+        margin-bottom: max(0.25vw, 2.5px);
+    }
+
+    .target-type {
+        display: flex;
+        align-items: center;
+        label {
+            font-size: max(.88vw, 8.8px);
+        }
+        input {
+            width: max(.88vw, 8.8px);
+        }
+        input {
+            margin: 0 max(0.25vw, 2.5px) 0 0;
+        }
+        * {
+            margin: 0;
+        }
+    }
+
+    input[type="text"],input[type="number"] {
+        font-size: max(.88vw, 8.8px);
+    }
+}
+
+.new-activity {
+    border-bottom: 0.1vw solid black;
+    margin-bottom: max(1vw, 10px);
+    transition: all ease 0.5s;
+    form {
+        position: relative;
+        .close {
+            top: max(1vw, 10px);
+            right: max(1vw, 10px);
+            position: absolute;
+            img {
+                width: max(1vw, 10px);
+                cursor: pointer;
+            }
+        }
+
+        border-radius: 0.5vw;
+        margin-bottom: max(1vw, 10px);
+        padding: max(1vw, 10px);
+        border: 0.1vw solid black;
+
+        display: flex;
+        flex-direction: column;
+
+        * {
+            margin-left: 0;
+            font-size: max(.88vw, 8.8px);
+        }
+
+        .controllers {
+            display: flex;
+            justify-content: flex-end;
+            margin: max(0.8vw, 8px) 0 0 0;
+
+            button {
+                background-color: #279668;
+                cursor: pointer;
+                padding: max(0.25vw, 2.5px) max(0.5vw, 5px);
+                font-size: max(1vw, 10px);
+                border-radius: 0.5vw;
+                border: none;
+                color: white;
+                margin-right: 0;
+            }
+        }
+    }
+}
+
+
+.warning {
+    color: #ae1b3f;
+    font-weight: 500;
+    font-size: max(.75vw, 7.5px);
+}

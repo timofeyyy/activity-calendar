@@ -1,0 +1,76 @@
+.field {
+  margin: max(0.5vw, 5px) 0;
+}
+.field p {
+  margin-bottom: max(0.25vw, 2.5px);
+}
+.field .target-type {
+  display: flex;
+  align-items: center;
+}
+.field .target-type label {
+  font-size: max(0.88vw, 8.8px);
+}
+.field .target-type input {
+  width: max(0.88vw, 8.8px);
+}
+.field .target-type input {
+  margin: 0 max(0.25vw, 2.5px) 0 0;
+}
+.field .target-type * {
+  margin: 0;
+}
+.field input[type=text], .field input[type=number] {
+  font-size: max(0.88vw, 8.8px);
+}
+
+.new-activity {
+  border-bottom: 0.1vw solid black;
+  margin-bottom: max(1vw, 10px);
+  transition: all ease 0.5s;
+}
+.new-activity form {
+  position: relative;
+}
+.new-activity form .close {
+  top: max(1vw, 10px);
+  right: max(1vw, 10px);
+  position: absolute;
+}
+.new-activity form .close img {
+  width: max(1vw, 10px);
+  cursor: pointer;
+}
+.new-activity form {
+  border-radius: 0.5vw;
+  margin-bottom: max(1vw, 10px);
+  padding: max(1vw, 10px);
+  border: 0.1vw solid black;
+  display: flex;
+  flex-direction: column;
+}
+.new-activity form * {
+  margin-left: 0;
+  font-size: max(0.88vw, 8.8px);
+}
+.new-activity form .controllers {
+  display: flex;
+  justify-content: flex-end;
+  margin: max(0.8vw, 8px) 0 0 0;
+}
+.new-activity form .controllers button {
+  background-color: #279668;
+  cursor: pointer;
+  padding: max(0.25vw, 2.5px) max(0.5vw, 5px);
+  font-size: max(1vw, 10px);
+  border-radius: 0.5vw;
+  border: none;
+  color: white;
+  margin-right: 0;
+}
+
+.warning {
+  color: #ae1b3f;
+  font-weight: 500;
+  font-size: max(0.75vw, 7.5px);
+}/*# sourceMappingURL=creation-form.css.map */

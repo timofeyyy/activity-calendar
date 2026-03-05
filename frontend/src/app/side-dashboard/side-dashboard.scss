@@ -1,0 +1,118 @@
+@use "../../variables.scss" as v;
+
+aside {
+    height: 100%;
+    width: max(30vw, 300px);
+    background-color: white;
+    margin: 0;
+    border-radius: 0.5vw 0 0 0.5vw;
+    padding: max(2vw, 20px);
+    position: relative;
+    .main-phrases {
+        color: black;
+        font-size: max(1.25vw, 12.5px);
+        font-weight: 400;
+    }
+
+    .float-new-item {
+        cursor: pointer;
+        bottom: max(1.5vw, 15px);
+        right: max(1.5vw, 15px);
+        position: absolute;
+        background-color: #279668;
+        padding: max(1vw, 10px);
+        border-radius: 0.5vw;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        img {
+            width: max(1vw, 10px);
+        }
+    }
+
+    .activites {
+        overflow-y: scroll;
+        height: stretch;
+        padding-top: max(1vw, 10px);
+        margin: max(2vw, 20px) 0;
+        border-top: 0.1vw solid black;
+        // display: flex;
+        // flex-direction: column;
+        .type-activity {
+            font-size: max(1vw, 10px);
+        }
+        .activity {
+            padding: max(0.5vw, 5px);
+            border: 0.1vw solid black;
+            border-radius: 0.5vw;
+            position: relative;
+            transition: all ease 0.5s;
+            margin-bottom: max(1vw, 10px);
+            p {
+                font-size: max(1vw, 10px);
+                color: gray;
+            }
+            .item-actions {
+                position: absolute;
+                right: max(0.5vw, 5px);
+                top: max(0.5vw, 5px);
+                display: flex;
+                div {
+                    border: 0.1vw solid black;
+                    cursor: pointer;
+                    margin: 0 0 0 max(0.5vw, 5px);
+                    padding: max(0.5vw, 5px);
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    border-radius: 0.5vw;
+                    img {
+                        width: max(0.75vw, 7.5px);
+                    }
+                }
+                .edit {
+                    // &:hover {
+                    background-color: rgba($color: #693aea, $alpha: 0.4);
+                    // }
+                }
+                .delete {
+                    // &:hover {
+                    background-color: rgba($color: #ae1b3f, $alpha: 0.4);
+                    // }
+                }
+            }
+            // .progress {
+            // border-radius: .;
+            // }
+
+            // .progress {
+            //     display: flex;
+            //     justify-content: flex-start;
+            //     align-items: center;
+            //     .progress-controllers {
+            //         width: max(1vw, 10px);
+            //     }
+            //     * {
+            //         margin: 0;
+            //     }
+            //     progress {
+            //         margin: 0 max(.5vw, 5px);
+            //     }
+            // }
+        }
+
+        .empty {
+            // height: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            h2 {
+                margin-bottom: max(1vw, 10px);
+            }
+            img {
+                width: max(4vw, 40px);
+            }
+        }
+    }
+}

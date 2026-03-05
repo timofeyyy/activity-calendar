@@ -1,0 +1,36 @@
+<div class="field">
+    <p>Упражнения</p>
+    <input type="text"
+           (change)="onExerciseNameChange($event.target.value)"
+           placeholder="Название"
+           maxlength="50">
+
+    @if(validation.exerciseName) {
+        <p class="warning">{{validation.exerciseName}}</p>
+    }
+</div>
+
+<div class="field">
+    <p>Цель (кол-во)</p>
+    <input type="number"
+           (change)="onDurationChange($event.target.value)"
+           placeholder="Повторения"
+           max="50">
+
+    @if(validation.targetRepetitions) {
+        <p class="warning">{{validation.targetRepetitions}}</p>
+    }
+</div>
+
+<div class="field">
+    <p>Описание (необязательно)</p>
+   <textarea
+  #desc
+  rows="5"
+  cols="30"
+  (input)="onDescriptionChnage(desc.value)">
+</textarea>
+    @if(validation.description) {
+        <p class="warning">{{validation.description}}</p>
+    }
+</div>

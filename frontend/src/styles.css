@@ -1,0 +1,63 @@
+* {
+  margin: 0 auto;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui;
+}
+
+*::-webkit-scrollbar {
+  width: 0.25vw;
+  height: 0.25vw;
+}
+
+*::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+  background-color: #cacaca;
+  border-radius: 1vw;
+}
+
+select:hover {
+  background-color: #693aea;
+  color: white;
+}
+select:hover option {
+  color: black;
+}
+select {
+  text-align: center;
+  color: black;
+  background-color: transparent;
+  font-family: inherit;
+  font-weight: 400;
+  font-size: max(0.88vw, 8.8px);
+  border-radius: 0.5vw;
+  outline: none;
+  border: 0;
+  padding: max(0.25vw, 2.5px) max(0.5vw, 5px);
+}
+select option {
+  background: white;
+  text-align: left;
+}
+select {
+  border: 0.1vw solid gray;
+}
+
+input {
+  padding: max(0.25vw, 2.5px) max(0.5vw, 5px);
+  border-radius: 0.5vw;
+  outline: none;
+  border: none;
+  border: 0.1vw solid black;
+}
+input:focus {
+  outline: none;
+  border-bottom: 0.1vw solid black;
+}
+
+textarea {
+  border-radius: 0.5vw;
+}/*# sourceMappingURL=styles.css.map */
